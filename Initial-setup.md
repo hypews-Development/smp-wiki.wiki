@@ -15,7 +15,7 @@ Open the Minecraft Launcher and find the `Fabric 1.20.1` profile and start the g
 > This might take some time if you are setting this up for the first time.
 
 # Installing the mods
-Visit [this link](https://github.com/hypews-Development/smp-wiki/releases/tag/v1.0) to download the modpack for the server.
+Visit [this link](https://github.com/joeecodes/smp-wiki/releases/tag/v1.1) to download the modpack for the server.
 To load the game with mods, you will need to add these to your Minecraft directory.
 ### Step 1
 Close Minecraft and open the Minecraft directory:  
